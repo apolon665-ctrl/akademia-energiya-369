@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <!-- 6-Sector Rainbow Color Wheel Matching Official Academy 369 Logo -->
+    <linearGradient id="folSpectrumBase" x1="0%" y1="35%" x2="100%" y2="65%">
+      <stop offset="0%" stop-color="#1565C0" />
+      <stop offset="22%" stop-color="#00897B" />
+      <stop offset="44%" stop-color="#43A047" />
+      <stop offset="64%" stop-color="#FDD835" />
+      <stop offset="84%" stop-color="#F4511E" />
+      <stop offset="100%" stop-color="#D81B60" />
+    </linearGradient>
+
+    <radialGradient id="folTopPurple" cx="50%" cy="10%" r="54%">
+      <stop offset="0%" stop-color="#7B1FA2" stop-opacity="1" />
+      <stop offset="56%" stop-color="#8E24AA" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#8E24AA" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="folTopLeftBlue" cx="15%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#1565C0" stop-opacity="0.96" />
+      <stop offset="58%" stop-color="#1E88E5" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#1E88E5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="folBottomLeftGreen" cx="17%" cy="74%" r="52%">
+      <stop offset="0%" stop-color="#1B9E4B" stop-opacity="0.96" />
+      <stop offset="58%" stop-color="#43A047" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#43A047" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="folBottomYellow" cx="53%" cy="89%" r="48%">
+      <stop offset="0%" stop-color="#FFEB3B" stop-opacity="0.98" />
+      <stop offset="58%" stop-color="#FBC02D" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FBC02D" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="folRightOrangeRed" cx="87%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#F4511E" stop-opacity="0.96" />
+      <stop offset="56%" stop-color="#FB8C00" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FB8C00" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="folTopRightMagenta" cx="83%" cy="25%" r="48%">
+      <stop offset="0%" stop-color="#E51C5B" stop-opacity="0.94" />
+      <stop offset="55%" stop-color="#C2185B" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#C2185B" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="folInnerClip">
+      <circle cx="100" cy="100" r="87" />
+    </clipPath>
+
+    <g id="folRainbowField">
+      <rect x="0" y="0" width="200" height="200" fill="url(#folSpectrumBase)" />
+      <rect x="0" y="0" width="200" height="200" fill="url(#folTopLeftBlue)" />
+      <rect x="0" y="0" width="200" height="200" fill="url(#folBottomLeftGreen)" />
+      <rect x="0" y="0" width="200" height="200" fill="url(#folBottomYellow)" />
+      <rect x="0" y="0" width="200" height="200" fill="url(#folRightOrangeRed)" />
+      <rect x="0" y="0" width="200" height="200" fill="url(#folTopRightMagenta)" />
+      <rect x="0" y="0" width="200" height="200" fill="url(#folTopPurple)" />
+    </g>
+
+    <g id="folCirclesGrid" fill="none">
+      <circle cx="100" cy="100" r="29" />
+      <circle cx="100" cy="71" r="29" />
+      <circle cx="125.11" cy="85.5" r="29" />
+      <circle cx="125.11" cy="114.5" r="29" />
+      <circle cx="100" cy="129" r="29" />
+      <circle cx="74.89" cy="114.5" r="29" />
+      <circle cx="74.89" cy="85.5" r="29" />
+      <circle cx="100" cy="42" r="29" />
+      <circle cx="150.23" cy="71" r="29" />
+      <circle cx="150.23" cy="129" r="29" />
+      <circle cx="100" cy="158" r="29" />
+      <circle cx="49.77" cy="129" r="29" />
+      <circle cx="49.77" cy="71" r="29" />
+      <circle cx="125.11" cy="56.5" r="29" />
+      <circle cx="150.23" cy="100" r="29" />
+      <circle cx="125.11" cy="143.5" r="29" />
+      <circle cx="74.89" cy="143.5" r="29" />
+      <circle cx="49.77" cy="100" r="29" />
+      <circle cx="74.89" cy="56.5" r="29" />
+      <circle cx="100" cy="13" r="29" />
+      <circle cx="125.11" cy="27.5" r="29" />
+      <circle cx="150.23" cy="42" r="29" />
+      <circle cx="175.34" cy="56.5" r="29" />
+      <circle cx="175.34" cy="85.5" r="29" />
+      <circle cx="175.34" cy="114.5" r="29" />
+      <circle cx="175.34" cy="143.5" r="29" />
+      <circle cx="150.23" cy="158" r="29" />
+      <circle cx="125.11" cy="172.5" r="29" />
+      <circle cx="100" cy="187" r="29" />
+      <circle cx="74.89" cy="172.5" r="29" />
+      <circle cx="49.77" cy="158" r="29" />
+      <circle cx="24.66" cy="143.5" r="29" />
+      <circle cx="24.66" cy="114.5" r="29" />
+      <circle cx="24.66" cy="85.5" r="29" />
+      <circle cx="24.66" cy="56.5" r="29" />
+      <circle cx="49.77" cy="42" r="29" />
+      <circle cx="74.89" cy="27.5" r="29" />
+    </g>
+
+    <mask id="folLogoMask">
+      <rect x="0" y="0" width="200" height="200" fill="black" />
+      <g clip-path="url(#folInnerClip)" stroke="white" stroke-width="7.2">
+        <use href="#folCirclesGrid" />
+      </g>
+      <circle cx="100" cy="100" r="87.2" fill="none" stroke="white" stroke-width="2.2" />
+      <circle cx="100" cy="100" r="91.5" fill="none" stroke="white" stroke-width="2.2" />
+      <circle cx="100" cy="100" r="96.5" fill="none" stroke="white" stroke-width="2.4" />
+    </mask>
+  </defs>
+
+  <circle cx="100" cy="100" r="98.5" fill="#FFFFFF" />
+  <g mask="url(#folLogoMask)">
+    <use href="#folRainbowField" />
+  </g>
+</svg>
